@@ -1,0 +1,6 @@
+data/
+*.o
+*.out
+*.bin
+.DS_Store
+Thumbs.db
